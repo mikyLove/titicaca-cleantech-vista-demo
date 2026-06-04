@@ -1,0 +1,6 @@
+{
+  "name": "Titicaca CleanTech",
+  "description": "Environmental Monitoring and Report Management Prototype for Lake Titicaca",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
