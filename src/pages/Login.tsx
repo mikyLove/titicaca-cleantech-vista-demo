@@ -151,7 +151,7 @@ export const Login: React.FC<LoginProps> = ({ onLoginSuccess, onNavigateToRegist
             <button
               id="btn-login-submit"
               type="submit"
-              className="w-full mt-6 bg-[--color-brand-primary] hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all text-xs flex items-center justify-center gap-2 shadow-md"
+              className="w-full mt-6 bg-peruRed hover:bg-peruRedDark text-white font-bold py-3 rounded-xl transition-all text-xs flex items-center justify-center gap-2 shadow-md"
             >
               <LogIn className="h-4 w-4 text-sky-200" />
               <span>Enter Portal</span>

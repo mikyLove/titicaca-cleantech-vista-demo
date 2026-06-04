@@ -92,10 +92,10 @@ export const CreateReportModal: React.FC<CreateReportModalProps> = ({
     <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 overflow-y-auto">
       <div 
         id="create-report-card"
-        className="bg-white rounded-3xl w-full max-w-2xl overflow-hidden shadow-2xl border border-slate-200 animate-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
+          className="bg-peruWhite rounded-3xl w-full max-w-2xl overflow-hidden shadow-2xl border border-peruRed animate-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
       >
         {/* Header */}
-        <div className="bg-[--color-brand-primary] text-white p-6 flex justify-between items-center shrink-0">
+        <div className="bg-peruRed text-white p-6 flex justify-between items-center shrink-0">
           <div className="space-y-1">
             <span className="text-[10px] bg-secondary-container text-on-secondary-container font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
               New Log Entry
@@ -144,7 +144,7 @@ export const CreateReportModal: React.FC<CreateReportModalProps> = ({
             </div>
 
             {/* Geography & Sectors */}
-            <div className="space-y-4 p-5 bg-slate-50 rounded-2xl border border-slate-100">
+            <div className="space-y-4 p-5 bg-peruGray rounded-2xl border border-peruRed">
               <span className="text-slate-800 text-xs font-bold uppercase tracking-wider block">Geographic Location Parameters</span>
               
               <div className="grid grid-cols-2 gap-4">
@@ -198,7 +198,7 @@ export const CreateReportModal: React.FC<CreateReportModalProps> = ({
               
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                 {/* pH */}
-                <div className="bg-slate-50/50 p-3 rounded-xl border border-slate-100 flex flex-col gap-1.5 justify-between">
+                <div className="bg-peruGray p-3 rounded-xl border border-peruRed flex flex-col gap-1.5 justify-between">
                   <span className="text-[10px] uppercase font-bold text-slate-500 flex items-center gap-1">
                     <Flame className="h-3 w-3 text-red-500" /> pH level
                   </span>
@@ -318,7 +318,7 @@ export const CreateReportModal: React.FC<CreateReportModalProps> = ({
           </div>
 
           {/* Action buttons footer */}
-          <div className="p-6 bg-slate-50 border-t border-slate-200 shrink-0 flex gap-3 justify-end">
+          <div className="p-6 bg-peruGray border-t border-peruRed shrink-0 flex gap-3 justify-end">
             <button
               id="btn-cancel-create"
               type="button"
@@ -330,7 +330,7 @@ export const CreateReportModal: React.FC<CreateReportModalProps> = ({
             <button
               id="btn-submit-report"
               type="submit"
-              className="px-6 py-2.5 rounded-xl bg-[--color-brand-primary] text-white hover:bg-[--color-brand-primary-container] font-bold text-xs transition-colors shadow-md flex items-center gap-1.5"
+              className="px-6 py-2.5 rounded-xl bg-peruRed text-white hover:bg-peruRedDark font-bold text-xs transition-colors shadow-md flex items-center gap-1.5"
             >
               <Save className="h-4 w-4" />
               Save Record

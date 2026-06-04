@@ -87,7 +87,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ currentUser, onLogout }) =
   const paginatedReports = displayReports.slice(startIndex, startIndex + reportsPerPage);
 
   return (
-    <div className="bg-brand-surface min-h-screen text-slate-800 flex flex-col font-sans">
+    <div className="bg-peruGray min-h-screen text-slate-800 flex flex-col font-sans">
       {/* Top Navbar */}
       <Navbar 
         currentUser={currentUser} 
@@ -113,7 +113,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ currentUser, onLogout }) =
             {activeTab === 'dashboard' && (
               <div className="space-y-6">
                 {/* Scientist Welcome Banner */}
-                <div className="bg-[--color-brand-primary-container] text-white p-6 md:p-8 rounded-3xl flex flex-col md:flex-row justify-between items-start md:items-center relative overflow-hidden shadow-md">
+                <div className="bg-peruRed text-white p-6 md:p-8 rounded-3xl flex flex-col md:flex-row justify-between items-start md:items-center relative overflow-hidden shadow-md">
                   <div className="relative z-10 space-y-1.5">
                     <span className="text-sky-300 font-bold text-[10px] uppercase tracking-widest">Scientist Hub Status</span>
                     <h2 className="font-bold text-lg md:text-2xl text-white tracking-tight">Welcome back, {currentUser.name.split(' ')[0]}</h2>
@@ -124,7 +124,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ currentUser, onLogout }) =
                   <button 
                     id="btn-trigger-creator"
                     onClick={() => setCreateReportOpen(true)}
-                    className="mt-5 md:mt-0 bg-[--color-brand-secondary] hover:bg-emerald-600 text-white px-5 py-3 rounded-2xl font-bold text-xs flex items-center gap-1.5 transition-all shadow-md shrink-0 active:scale-95 lg:hidden"
+                    className="mt-5 md:mt-0 bg-peruWhite text-peruRed hover:bg-peruRedDark hover:text-white px-5 py-3 rounded-2xl font-bold text-xs flex items-center gap-1.5 transition-all shadow-md shrink-0 active:scale-95 lg:hidden"
                   >
                     <Plus className="h-4 w-4" />
                     Record Water Sample
@@ -374,8 +374,8 @@ export const Dashboard: React.FC<DashboardProps> = ({ currentUser, onLogout }) =
       </div>
 
       {/* Technical Footer */}
-      <footer className="mt-auto py-6 border-t border-slate-100 bg-white/50 backdrop-blur-sm shrink-0" id="environmental-mvp-footer">
-        <div className="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase font-bold text-slate-400 tracking-wider">
+          <footer className="mt-auto py-6 border-t border-peruRed bg-peruRed shrink-0" id="environmental-mvp-footer">
+        <div className="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase font-bold text-white tracking-wider">
           <div className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
             <span>Titicaca CleanTech MVP Platform</span>
@@ -404,7 +404,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ currentUser, onLogout }) =
             className="w-72 bg-white h-full p-6 animate-in slide-in-from-left duration-200 flex flex-col gap-6"
           >
             <div className="flex items-center gap-3">
-              <div className="bg-[--color-brand-primary-container] h-9 w-9 rounded-xl flex items-center justify-center text-white">
+              <div className="bg-peruRed h-9 w-9 rounded-xl flex items-center justify-center text-white">
                 <Plus className="h-5 w-5" />
               </div>
               <span className="font-bold text-slate-900 text-md">Titicaca CleanTech</span>

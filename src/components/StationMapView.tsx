@@ -74,7 +74,7 @@ export const StationMapView: React.FC = () => {
   ];
 
   return (
-    <div className="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+    <div className="bg-peruWhite p-6 md:p-8 rounded-2xl border border-peruRed shadow-sm space-y-6">
       {/* Header */}
       <div>
         <h3 className="font-bold text-slate-900 text-lg md:text-xl flex items-center gap-2">
@@ -190,8 +190,8 @@ export const StationMapView: React.FC = () => {
 
               <div>
                 <h4 className="font-bold text-slate-900 text-md">{selectedStation.name}</h4>
-                <div className="flex items-center gap-1.5 text-slate-400 text-xs mt-1.5 font-semibold">
-                  <MapPin className="h-4 w-4 text-[--color-brand-secondary]" />
+                  <div className="flex items-center gap-1.5 text-slate-400 text-xs mt-1.5 font-semibold">
+                    <MapPin className="h-4 w-4 text-peruRed" />
                   <span>Lake Region: {selectedStation.country} Territory</span>
                 </div>
               </div>
@@ -217,7 +217,7 @@ export const StationMapView: React.FC = () => {
               </div>
             </div>
           ) : (
-            <div className="bg-slate-50 p-6 rounded-2xl border border-dashed border-slate-200 flex flex-col items-center justify-center text-center text-slate-400  h-48">
+            <div className="bg-peruGray p-6 rounded-2xl border border-dashed border-peruRed flex flex-col items-center justify-center text-center text-slate-400  h-48">
               <span className="material-symbols-outlined text-4xl mb-2 text-slate-300">map</span>
               <p className="text-xs font-medium">Select a station checkpoint on the map to visualize immediate environmental telemetry.</p>
             </div>

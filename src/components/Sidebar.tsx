@@ -34,8 +34,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
   return (
     <aside className="hidden lg:flex lg:col-span-3 flex-col gap-6" id="sidebar-navigation">
       {/* Brand Section */}
-      <div className="bg-white p-5 rounded-2xl border border-[--color-brand-outline-variant] flex items-center gap-3">
-        <div className="bg-[--color-brand-primary-container] h-10 w-10 rounded-xl flex items-center justify-center text-white shrink-0 shadow-sm">
+      <div className="bg-peruWhite p-5 rounded-2xl border border-peruRed flex items-center gap-3">
+        <div className="bg-peruRed h-10 w-10 rounded-xl flex items-center justify-center text-white shrink-0 shadow-sm">
           <Droplet className="h-5 w-5 text-sky-300 fill-sky-300/30" />
         </div>
         <div>
@@ -45,7 +45,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
 
       {/* Main Navigation */}
-      <nav className="bg-white p-2 rounded-2xl flex flex-col gap-1 border border-[--color-brand-outline-variant] shadow-sm">
+      <nav className="bg-peruWhite p-2 rounded-2xl flex flex-col gap-1 border border-peruRed shadow-sm">
         {menuItems.map((item) => {
           const Icon = item.icon;
           const isActive = activeTab === item.id;
@@ -56,7 +56,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               onClick={() => setActiveTab(item.id)}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition-all duration-200 text-left ${
                 isActive
-                  ? 'bg-[--color-brand-primary] text-white shadow-md'
+                  ? 'bg-peruRed text-white shadow-md'
                   : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
               }`}
             >
@@ -71,7 +71,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           onClick={() => setActiveTab('settings')}
           className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition-all duration-200 text-left ${
             activeTab === 'settings'
-              ? 'bg-[--color-brand-primary] text-white shadow-md'
+              ? 'bg-peruRed text-white shadow-md'
               : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
           }`}
         >
@@ -81,7 +81,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </nav>
 
       {/* Profile & Live Status Section */}
-      <div className="bg-white p-5 rounded-2xl border border-[--color-brand-outline-variant] flex flex-col gap-4 shadow-sm">
+      <div className="bg-peruWhite p-5 rounded-2xl border border-peruRed flex flex-col gap-4 shadow-sm">
         <div className="flex items-center gap-3">
           <div className="h-11 w-11 rounded-full overflow-hidden border border-slate-200 bg-slate-50 shrink-0">
             <img 

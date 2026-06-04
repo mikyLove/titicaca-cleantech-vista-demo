@@ -56,7 +56,7 @@ export const ReportDetailModal: React.FC<ReportDetailModalProps> = ({
         className="bg-white rounded-3xl w-full max-w-3xl overflow-hidden shadow-2xl border border-slate-200 animate-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
       >
         {/* Header Title */}
-        <div className="bg-slate-900 text-white p-6 flex justify-between items-center shrink-0">
+        <div className="bg-peruRed text-white p-6 flex justify-between items-center shrink-0">
           <div className="space-y-1">
             <span className="text-[10px] bg-sky-500/20 text-sky-300 font-bold px-2 py-0.5 rounded-full uppercase tracking-widest">
               Data Analysis Profile
@@ -77,7 +77,7 @@ export const ReportDetailModal: React.FC<ReportDetailModalProps> = ({
           {/* Metadata Row */}
           <div className="flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-slate-500 font-semibold bg-slate-50 p-3.5 rounded-2xl border border-slate-100">
             <span className="flex items-center gap-1">
-              <MapPin className="h-4 w-4 text-[--color-brand-secondary]" />
+              <MapPin className="h-4 w-4 text-peruRed" />
               {report.location} ({report.sector})
             </span>
             <span className="hidden sm:inline w-1.5 h-1.5 rounded-full bg-slate-300"></span>

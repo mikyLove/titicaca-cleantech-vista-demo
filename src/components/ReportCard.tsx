@@ -14,7 +14,7 @@ export const ReportCard: React.FC<ReportCardProps> = ({ report, onViewDetails })
   return (
     <article 
       id={`report-card-${report.id}`}
-      className="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md hover:border-[--color-brand-secondary] transition-all duration-300 group flex flex-col md:flex-row overflow-hidden"
+      className="bg-peruWhite rounded-2xl border border-peruRed shadow-sm hover:shadow-md transition-all duration-300 group flex flex-col md:flex-row overflow-hidden"
     >
       {/* Optional image preview with mock cover */}
       <div className="md:w-52 h-48 md:h-auto bg-slate-50 flex items-center justify-center border-b md:border-b-0 md:border-r border-slate-100 relative overflow-hidden shrink-0">
@@ -58,11 +58,11 @@ export const ReportCard: React.FC<ReportCardProps> = ({ report, onViewDetails })
                   RLS simulated
                 </span>
               </div>
-              <h4 className="font-bold text-md md:text-lg text-slate-900 group-hover:text-[--color-brand-secondary] transition-colors leading-snug line-clamp-1">
+              <h4 className="font-bold text-md md:text-lg text-slate-900 group-hover:text-peruRed transition-colors leading-snug line-clamp-1">
                 {report.title}
               </h4>
               <div className="flex items-center gap-2 text-slate-500 mt-1">
-                <MapPin className="h-3.5 w-3.5 text-[--color-brand-secondary] shrink-0" />
+                <MapPin className="h-3.5 w-3.5 text-peruRed shrink-0" />
                 <span className="text-xs font-semibold text-slate-600">{report.location}</span>
                 <span className="h-1 w-1 bg-slate-300 rounded-full"></span>
                 <span className="text-xs text-slate-400 font-medium">{report.country}</span>
@@ -157,7 +157,7 @@ export const ReportCard: React.FC<ReportCardProps> = ({ report, onViewDetails })
           <button 
             id={`btn-view-details-${report.id}`}
             onClick={() => onViewDetails(report)}
-            className="text-[--color-brand-secondary] font-extrabold text-xs tracking-wider uppercase flex items-center gap-1 group-hover:gap-1.5 transition-all hover:text-emerald-700"
+            className="text-peruRed font-extrabold text-xs tracking-wider uppercase flex items-center gap-1 group-hover:gap-1.5 transition-all hover:text-peruRedDark"
           >
             <span>Analyze Chemistry</span> 
             <ArrowRight className="h-4 w-4" />

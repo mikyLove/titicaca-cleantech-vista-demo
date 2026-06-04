@@ -186,7 +186,7 @@ export const Register: React.FC<RegisterProps> = ({ onRegisterSuccess, onNavigat
             <button
               id="btn-register-submit"
               type="submit"
-              className="w-full mt-4 bg-[--color-brand-primary] hover:bg-slate-800 text-white font-bold py-2.5 rounded-xl transition-all text-xs flex items-center justify-center gap-2 shadow-md"
+              className="w-full mt-4 bg-peruRed hover:bg-peruRedDark text-white font-bold py-2.5 rounded-xl transition-all text-xs flex items-center justify-center gap-2 shadow-md"
             >
               <UserPlus className="h-4 w-4 text-sky-200" />
               <span>Enroll Researcher</span>

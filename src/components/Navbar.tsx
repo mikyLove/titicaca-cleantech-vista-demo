@@ -37,7 +37,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </button>
 
         <div className="flex items-center gap-2.5">
-          <div className="flex lg:hidden bg-[--color-brand-primary-container] h-8 w-8 rounded-lg items-center justify-center text-white">
+          <div className="flex lg:hidden bg-peruRed h-8 w-8 rounded-lg items-center justify-center text-white">
             <Droplet className="h-4 w-4 text-sky-300 fill-sky-300/30" />
           </div>
           <div>
