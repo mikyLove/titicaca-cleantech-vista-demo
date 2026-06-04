@@ -3,17 +3,33 @@
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   
-  /* Custom Titicaca Corporate Palette */
-  --color-brand-primary: #001e40;
-  --color-brand-primary-container: #003264;
-  --color-brand-secondary: #006a62;
-  --color-brand-secondary-container: #5ef6e6;
-  --color-brand-surface: #f7f9fb;
+  /* Custom Titicaca Corporate Palette - improved contrast */
+  --color-brand-primary: #0b3d91; /* stronger deep blue */
+  --color-brand-primary-container: #0f4bb6; /* brighter primary for hover/accents */
+  --color-brand-secondary: #00796b; /* vivid teal */
+  --color-brand-secondary-container: #00c4a7; /* brighter teal accent */
+  --color-brand-surface: #f5f7fb; /* subtle off-white for surface */
+  --color-brand-outline-variant: #e6eef9; /* outline for cards */
+  --color-text-default: #071124; /* high-contrast body text */
+  --color-text-muted: #475569; /* for secondary text */
 }
 
 body {
   font-family: 'Inter', sans-serif;
   -webkit-font-smoothing: antialiased;
-  background-color: #f7f9fb;
+  background-color: var(--color-brand-surface);
+  color: var(--color-text-default);
 }
+
+/* Improve button/link contrast defaults */
+.btn-primary {
+  background-color: var(--color-brand-primary);
+  color: white;
+}
+.btn-primary:hover {
+  background-color: var(--color-brand-primary-container);
+}
+
+/* utility for muted text */
+.text-muted { color: var(--color-text-muted); }
 
