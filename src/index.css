@@ -33,3 +33,15 @@ body {
 /* utility for muted text */
 .text-muted { color: var(--color-text-muted); }
 
+/* Fix Tailwind-generated bracket utilities that lack var() wrapper in some builds */
+.bg-\[--color-brand-primary\] { background-color: var(--color-brand-primary) !important; }
+.bg-\[--color-brand-primary-container\] { background-color: var(--color-brand-primary-container) !important; }
+.bg-\[--color-brand-secondary\] { background-color: var(--color-brand-secondary) !important; }
+.bg-\[--color-brand-surface\] { background-color: var(--color-brand-surface) !important; }
+.text-\[--color-brand-secondary\] { color: var(--color-brand-secondary) !important; }
+.text-\[--color-brand-primary\] { color: var(--color-brand-primary) !important; }
+.border-\[--color-brand-outline-variant\] { border-color: var(--color-brand-outline-variant) !important; }
+
+/* Ensure brand-surface utility exists */
+.bg-brand-surface { background-color: var(--color-brand-surface) !important; }
+
